@@ -1,0 +1,6 @@
+/target
+/.omc/
+.idea/
+*.iml
+.DS_Store
+*.jsonl
