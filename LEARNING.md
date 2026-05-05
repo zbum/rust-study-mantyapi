@@ -48,8 +48,8 @@ CheckResult  { target_id, checked_at, status_code, duration_ms, error }
 | Step | 주제 | 핵심 개념 | 상태 |
 |------|------|----------|------|
 | 1 | tokio 기초 + 프로젝트 셋업 | `#[tokio::main]`, `async fn`/`.await`, `Future` trait, runtime | ✅ 완료 |
-| 2 | HTTP 클라이언트 (reqwest) | 단일 GET, async 에러 처리, 응답 파싱 | 🟡 진행중 |
-| 3 | 동시성 — join!/spawn/sequential | 세 패턴 비교, 시간 측정으로 차이 체감 | ⬜ 예정 |
+| 2 | HTTP 클라이언트 (reqwest) | 단일 GET, async 에러 처리, 응답 파싱 | ✅ 완료 |
+| 3 | 동시성 — join!/spawn/sequential | 세 패턴 비교, 시간 측정으로 차이 체감 | 🟡 진행중 |
 | 4 | axum 서버 기초 | router, handler, extractor, JSON 요청/응답 | ⬜ 예정 |
 | 5 | 공유 상태 | `Arc<RwLock<T>>`, axum `State` extractor, async ownership | ⬜ 예정 |
 | 6 | 백그라운드 워커 | `tokio::spawn`, `tokio::time::interval`, channel | ⬜ 예정 |
